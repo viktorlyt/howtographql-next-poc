@@ -4,7 +4,7 @@ This repository is a **Proof of Concept** for the [GraphQL Foundation 2027 Call 
 
 The live tutorial is still a useful GraphQL resource, but the original site is built on Gatsby 1 beta, React 15, and Node 7.9. Its hosted GraphQL sandbox is no longer available, so the Core Concepts lesson currently tells readers that **Run in Sandbox is no longer provided**. This PoC replaces that broken dependency with real GraphQL execution in the browser.
 
-**Live demo:** `https://YOUR-VERCEL-DEMO-URL.vercel.app` _(placeholder — replace after deployment)_
+**Live demo:** `https://howtographql-next-poc.vercel.app/`
 
 ## What this PoC includes
 
